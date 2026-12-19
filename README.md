@@ -1,0 +1,2 @@
+# zerohax
+Best FiveM Anticheat
